@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="Animated terminal: whoami, mission and SentryLab detection results">
+  <defs>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#62e0ff"/><stop offset=".4" stop-color="#52aeff"/><stop offset=".7" stop-color="#fd5c79"/><stop offset="1" stop-color="#6d45ce"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#ffffff" opacity=".018"/></pattern>
+  </defs>
+  <style>
+    text{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;font-size:15px}
+    .p{fill:#62e0ff}.c{fill:#e6edf3}.o{fill:#8b949e}.g{fill:#3fb950}.r{fill:#fd5c79}.v{fill:#a78bfa}.y{fill:#f2cc60}
+    .l{opacity:0;animation:show 14s infinite}
+    @keyframes show{0%{opacity:0}2%{opacity:1}92%{opacity:1}97%{opacity:0}100%{opacity:0}}
+    .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+    .sweep{animation:sweep 6s linear infinite}@keyframes sweep{from{transform:translateY(-40px)}to{transform:translateY(340px)}}
+  </style>
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="858" height="38" rx="14" fill="#161b22"/><rect x="1" y="26" width="858" height="13" fill="#161b22"/>
+  <rect x="1" y="38" width="858" height="2" fill="url(#bar)"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="44" cy="20" r="6" fill="#ffbd2e"/><circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="430" y="25" text-anchor="middle" class="o" style="font-size:13px">fred@sentrylab: ~/soc  ·  zsh</text>
+  <rect x="1" y="40" width="858" height="288" fill="url(#scan)"/>
+  <g filter="url(#glow)">
+    <text x="24" y="72"  class="l" style="animation-delay:.2s"><tspan class="p">❯</tspan><tspan class="c"> whoami</tspan></text>
+    <text x="24" y="96"  class="l" style="animation-delay:.9s"><tspan class="g">frederick-kankam</tspan><tspan class="o"> · software engineer → cloud security · UG Legon CS</tspan></text>
+    <text x="24" y="128" class="l" style="animation-delay:1.8s"><tspan class="p">❯</tspan><tspan class="c"> cat focus.txt</tspan></text>
+    <text x="24" y="152" class="l" style="animation-delay:2.5s"><tspan class="r">[cyber]</tspan><tspan class="c" x="96"> detection engineering · SIEM · MITRE ATT&amp;CK · threat models</tspan></text>
+    <text x="24" y="176" class="l" style="animation-delay:3.0s"><tspan class="y">[cloud]</tspan><tspan class="c" x="96"> AWS · Terraform · CloudTrail · least-privilege IAM</tspan></text>
+    <text x="24" y="200" class="l" style="animation-delay:3.5s"><tspan class="v">[ai]</tspan><tspan class="c" x="96"> ReAct agents · MCP servers · on-device LLMs</tspan></text>
+    <text x="24" y="232" class="l" style="animation-delay:4.6s"><tspan class="p">❯</tspan><tspan class="c"> ./sentrylab --replay-attacks --verify-detections</tspan></text>
+    <text x="24" y="256" class="l" style="animation-delay:5.6s"><tspan class="o">  executing 6 ATT&amp;CK techniques ...</tspan><tspan class="g"> 6/6 detected ✔</tspan><tspan class="o">  alert → SNS ✔  cost ≈ $0</tspan></text>
+    <text x="24" y="288" class="l" style="animation-delay:6.8s"><tspan class="p">❯</tspan><tspan class="c"> </tspan><tspan class="g">status: hunting threats, shipping secure code</tspan><tspan class="p cur"> █</tspan></text>
+  </g>
+  <rect class="sweep" x="1" y="0" width="858" height="40" fill="#62e0ff" opacity=".035"/>
+</svg>
